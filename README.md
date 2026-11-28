@@ -1,2 +1,2 @@
-# split-keybard
+# split-keybord
 a split keyboard
